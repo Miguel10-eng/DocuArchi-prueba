@@ -1,0 +1,181 @@
+.container {
+  height: 77vh;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+}
+
+.btnClear {
+  background-color: #dc2626;
+  border-color: #dc2626;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.btnClear:hover {
+  background-color: #b91c1c !important;
+  border-color: #b91c1c !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.35);
+}
+
+.btnPending {
+  background-color: #64748b;
+  border-color: #64748b;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.btnPending:hover {
+  background-color: #475569 !important;
+  border-color: #475569 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(100, 116, 139, 0.35);
+}
+
+.btnRad {
+  background-color: #1677ff;
+  border-color: #1677ff;
+  color: #fff;
+  border-radius: 12px;
+}
+
+.btnRad:hover {
+  background-color: #4096ff !important;
+  border-color: #4096ff !important;
+  color: white !important;
+  transform: translateY(-2px);
+}
+
+.btnRemite {
+  min-width: 42px;
+}
+
+.btnRemite:hover {
+  transform: translateY(-2px) !important;
+}
+
+.btnConsulta {
+  border-radius: 12px;
+}
+
+.btnConsulta:hover {
+  transform: translateY(-2px) !important;
+}
+
+@media (min-width: 1400px) {
+  .container {
+    height: 84vh;
+  }
+}
+
+.modernCard {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.modernCard :global(.ant-card-head) {
+  background: linear-gradient(135deg, #e8f0ff, #ffffff);
+  box-shadow: 0 3px 8px rgba(13, 110, 253, 0.12);
+  border-bottom: 1px solid #d6e4ff;
+  border-left: 6px solid #0d6efd;
+}
+
+.cardTitle {
+  color: #1677ff;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.cardTitle i {
+  font-size: 16px;
+  color: #1677ff;
+}
+
+.footer {
+  padding: 16px 24px;
+  border-top: 1px solid #f0f0f0;
+  background: #fff;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.03);
+  width: 100%;
+}
+
+.actionBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+}
+
+.actionBarLeft {
+  display: flex;
+  align-items: center;
+}
+
+.actionBarRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.secondaryActions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.primaryActions {
+  display: flex;
+  align-items: center;
+}
+
+.actionBtn {
+  min-width: 146px;
+}
+
+.footer :global(.ant-btn) {
+  height: 42px;
+  padding: 0 22px;
+  border-radius: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 992px) {
+  .actionBar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .actionBarLeft,
+  .actionBarRight,
+  .secondaryActions,
+  .primaryActions {
+    width: 100%;
+  }
+
+  .actionBarRight {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .secondaryActions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .actionBtn {
+    width: 100%;
+    min-width: 0;
+  }
+}

@@ -1,0 +1,81 @@
+/* Overlay que bloquea toda interacción */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 9999;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 24px;
+
+  pointer-events: auto;
+}
+
+/* Caja del aviso */
+.contenedor {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px 24px;
+  max-width: 420px;
+  width: 90%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.25s ease-out;
+}
+
+/* Texto del mensaje */
+.mensaje {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 15px;
+  color: #2d2d2d;
+  margin-bottom: 12px;
+}
+
+/* Icono */
+.icono {
+  font-size: 18px;
+}
+
+/* Botón */
+.botonLogin {
+  margin-top: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 16px;
+  border-radius: 10px;
+
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 14px;
+
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.botonLogin:hover {
+  background: #1e4fd6;
+}
+
+.botonLogin:active {
+  transform: scale(0.97);
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

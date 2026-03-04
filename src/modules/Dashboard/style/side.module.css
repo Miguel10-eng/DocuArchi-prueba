@@ -1,0 +1,42 @@
+.sider {
+  height: 100vh;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(141, 141, 141, 0.35);
+  position: relative;
+  overflow: visible; /* CRÍTICO */
+
+}
+
+.logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo img {
+  height: 50px;
+  transition: all 0.3s ease;
+}
+
+/* SOLO el menú scrollea */
+.menu {
+  height: calc(100vh - 64px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: white;
+}
+
+/* POPUP DEL SUBMENU */
+:global(.ant-menu-submenu-popup) {
+  border-radius: 14px;
+  max-height: calc(75vh - 64px);
+  overflow-y: auto;
+}
+
+/* ITEM ACTIVO */
+.menu :global(.ant-menu-item-selected) {
+  background: #1677ff !important;
+  color: white;
+}
